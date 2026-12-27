@@ -63,7 +63,7 @@ python -m pip install numpy
 
 1.  Export the WhatsApp group conversation as a **text file** (`.txt`).
 2.  Place the exported file at `dataset/chat.txt`.
-3.  Open `GroupDNA_Jinu_Cleaned.ipynb` in VS Code or Jupyter.
+3.  Open `GroupDNA_Jinu.ipynb` in VS Code or Jupyter.
 4.  Make sure NumPy is installed in the active Python environment.
 5.  Choose **Restart Kernel and Run All**.
 6.  Review the parsing summary, group statistics, participant profiles,
