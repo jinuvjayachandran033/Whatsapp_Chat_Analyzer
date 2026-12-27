@@ -1,4 +1,4 @@
-# GroupDNA --- WhatsApp Group Communication Analyzer
+# WhatsApp Chat Communication Analyzer
 
 
 **Student:** Jinu J Chandran\
@@ -9,10 +9,10 @@
 ## Overview
 
 
-GroupDNA is a Python notebook project that analyses an exported Whats
-group conversation. It uses a custom message parser, basic numerical
-analysis and transparent rule-based classifications to explore how
-participants communicate in a group.
+WhatsApp Chat Communication Analyzer is a Python notebook 
+project that analyses an exported WhatsApp group conversation. It uses a custom
+message parser, basic numerical analysis and transparent rule-based classifications 
+to explore how participants communicate in a group.
 
 
 The project examines: - Participation and message volume - Average
@@ -35,7 +35,7 @@ Keep the notebook and dataset arranged like this:
 ``` text
 GroupDNA/
 │
-├── GroupDNA_Jinu_Cleaned.ipynb
+├── GroupDNA_Jinu.ipynb
 │
 └── dataset/
     └── hostel_bois.txt
@@ -81,7 +81,7 @@ python -m pip install numpy
 
 1.  Export the WhatsApp group conversation as a **text file** (`.txt`
 2.  Place the exported file at `dataset/chat.txt`.
-3.  Open `GroupDNA_Jinu_Cleaned.ipynb` in VS Code or Jupyter.
+3.  Open `GroupDNA_Jinu.ipynb` in VS Code or Jupyter.
 4.  Make sure NumPy is installed in the active Python environment.
 5.  Choose **Restart Kernel and Run All**.
 6.  Review the parsing summary, group statistics, participant profile
