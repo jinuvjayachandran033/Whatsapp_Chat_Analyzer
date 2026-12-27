@@ -27,7 +27,7 @@ Keep the notebook and dataset arranged like this:
 ``` text
 GroupDNA/
 │
-├── GroupDNA_Jinu_Cleaned.ipynb
+├── GroupDNA_Jinu.ipynb
 │
 └── dataset/
     └── chat.txt
